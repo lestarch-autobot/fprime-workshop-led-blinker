@@ -39,6 +39,8 @@ telemetry packets LedBlinkerDeploymentPackets {
     LedBlinker.cmdSeq.CS_Errors
     ComCcsds.commsBufferManager.NoBuffs
     ComCcsds.commsBufferManager.EmptyBuffs
+    ComCcsds.apidSequenceValidator.MismatchCount
+    ComCcsds.apidSequenceValidator.ReportingEnabled
 
     LedBlinker.rateGroup_1Hz.RgCycleSlips
     LedBlinker.rateGroup_0_5Hz.RgCycleSlips
